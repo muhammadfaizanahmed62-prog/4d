@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "116055679812",
+    "project_id": "fourdapp-e21d3",
+    "storage_bucket": "fourdapp-e21d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116055679812:android:364f5636e4bd0ad36f6d11",
+        "android_client_info": {
+          "package_name": "com.example.fourd_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "116055679812-55j705qp3ve868lraaha6prlcvdcpo5u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fourd_app",
+            "certificate_hash": "4beffb8a374c77e91b575a7abed0986970255ead"
+          }
+        },
+        {
+          "client_id": "116055679812-0pkfmrottgsbpng8auhorgt02r9pdern.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7ixlq3vl_nYziMNDYookCSZPDsWvdOAc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "116055679812-0pkfmrottgsbpng8auhorgt02r9pdern.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "116055679812-lb15b8blea3t4gnm694f02dai05kma4d.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fourdApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
